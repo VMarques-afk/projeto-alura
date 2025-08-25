@@ -1,7 +1,7 @@
 let amigos = [];
 
 function adicionarAmigo() {
-    const input = document.getElementById('nome-amigo');
+    const input = document.getElementById('amigo'); // Corrigido para 'amigo'
     const nome = input.value.trim();
     if (nome === "") {
         alert("Por favor, insira um nome.");
@@ -10,20 +10,10 @@ function adicionarAmigo() {
     amigos.push(nome);
     input.value = "";
     mostrarAmigos();
-
-    // Exibe mensagem de sucesso
-    const mensagem = document.getElementById('mensagem-sucesso');
-    if (mensagem) {
-        mensagem.textContent = "Adicionado com sucesso!";
-        mensagem.style.display = "block";
-        setTimeout(() => {
-            mensagem.style.display = "none";
-        }, 2000);
-    }
 }
 
 function mostrarAmigos() {
-     const lista = document.getElementById('lista-amigos');
+    const lista = document.getElementById('listaAmigos'); // Corrigido para 'listaAmigos'
     lista.innerHTML = "";
     for (const nome of amigos) { 
         const li = document.createElement('li');
@@ -39,7 +29,7 @@ function sortearAmigo() {
     }
     const indice = Math.floor(Math.random() * amigos.length);
     const amigoSorteado = amigos[indice];
-    const resultado = document.getElementById('resultado-sorteio');
-    resultado.innerHTML = `Amigo sorteado: <strong>${amigoSorteado}</strong>`;
+    const resultado = document.getElementById('resultado');
+    resultado.innerHTML = `<li>Amigo sorteado: <strong>${amigoSorteado}</strong></li>`;
 }
 
