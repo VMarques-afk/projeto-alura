@@ -33,3 +33,10 @@ function sortearAmigo() {
     resultado.innerHTML = `<li>Amigo sorteado: <strong>${amigoSorteado}</strong></li>`;
 }
 
+function limparLista() {
+    amigos = [];
+    mostrarAmigos();
+    const resultado = document.getElementById('resultado');
+    resultado.innerHTML = "";
+}
+
